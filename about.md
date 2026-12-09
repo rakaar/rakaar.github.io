@@ -8,6 +8,6 @@ I am a neuroscience researcher transitioning into AI safety. Previously worked i
 
 I like [reading books](https://www.goodreads.com/user/show/201328396-raghavendra-k) and watching movies.
 
-[CV](https://drive.google.com/file/d/1U6sI7ve25MsyHspPub4KeYyfOLTbWL88/view?usp=sharing) · [X (@RaghavendraKau9)](https://x.com/RaghavendraKau9)
+[CV (December 2026)](/assets/cv/Raghavendra_Archak_Resume_Dec_2026.pdf) · [X (@RaghavendraKau9)](https://x.com/RaghavendraKau9)
 
 Contact: `raghavendra.kaushik.iitkgp@gmail.com`
